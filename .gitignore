@@ -1,5 +1,3 @@
-client_secret_460166541783-kknh69kg925o5voitl6d0cgjg2sjdtka.apps.googleusercontent.com.json
-token.json
 .idea/
 
 # Byte-compiled / optimized / DLL files
@@ -132,7 +130,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -173,3 +170,5 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+config.bat
+node_modules
